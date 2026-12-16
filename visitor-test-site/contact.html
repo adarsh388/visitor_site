@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Visitor Test Site</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <nav>
+    <strong>My Test Site</strong>
+    <div>
+      <a href="/index.html">Home</a>
+      <a href="/about.html">About</a>
+      <a href="/contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <main>
+    <h1>Contact</h1>
+    <p>Fill this in and the name and email will be included in your Telegram alert.</p>
+
+    <form id="contactForm" class="card">
+      <label>Name <input type="text" name="name" required></label>
+      <label>Email <input type="email" name="email" required></label>
+      <label>Message <textarea name="message" rows="3"></textarea></label>
+      <label class="check"><input type="checkbox" name="consent" required> I agree that my details are sent to the site owner.</label>
+      <button type="submit">Send</button>
+      <p id="formStatus"></p>
+    </form>
+
+    <div class="card">
+      <h2>Tracker status</h2>
+      <p id="status">Checking…</p>
+    </div>
+  </main>
+
+  <footer>This site records basic visit details (page, device, approximate location) to understand traffic.</footer>
+
+  <script src="/js/track.js" defer></script>
+</body>
+</html>
